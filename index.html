@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>한국 돈 복사 게임 💰</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>💰 한국 돈 복사 게임 💰</h1>
+            <p class="game-description">재미있는 가상 돈 복사 게임! 클릭해서 돈을 복사해보세요!</p>
+        </header>
+
+        <div class="game-stats">
+            <div class="stat">
+                <span class="stat-label">총 금액:</span>
+                <span id="totalAmount" class="stat-value">0원</span>
+            </div>
+            <div class="stat">
+                <span class="stat-label">복사 횟수:</span>
+                <span id="copyCount" class="stat-value">0회</span>
+            </div>
+        </div>
+
+        <div class="money-selector">
+            <h3>복사할 지폐를 선택하세요:</h3>
+            <div class="money-buttons">
+                <button class="money-btn" data-value="1000" data-type="천원">
+                    <img src="1000won.jpeg" alt="천원">
+                    <span>천원</span>
+                </button>
+                <button class="money-btn" data-value="5000" data-type="오천원">
+                    <img src="5000won.jpeg" alt="오천원">
+                    <span>오천원</span>
+                </button>
+                <button class="money-btn" data-value="10000" data-type="만원">
+                    <img src="10000won.webp" alt="만원">
+                    <span>만원</span>
+                </button>
+                <button class="money-btn" data-value="50000" data-type="오만원">
+                    <img src="50000won.png" alt="오만원">
+                    <span>오만원</span>
+                </button>
+            </div>
+        </div>
+
+        <div class="game-area">
+            <div class="copy-machine">
+                <div class="machine-display">
+                    <p>선택한 지폐: <span id="selectedMoney">없음</span></p>
+                    <button id="copyBtn" class="copy-button" disabled>
+                        💰 돈 복사하기! 💰
+                    </button>
+                </div>
+            </div>
+
+            <div class="money-display" id="moneyDisplay">
+                <!-- 복사된 돈들이 여기에 표시됩니다 -->
+            </div>
+        </div>
+
+        <div class="game-controls">
+            <button id="clearBtn" class="control-btn clear">
+                🗑️ 모두 지우기
+            </button>
+            <button id="autoBtn" class="control-btn auto">
+                ⚡ 자동 복사 (OFF)
+            </button>
+        </div>
+
+        <footer>
+            <p class="disclaimer">
+                ⚠️ 이것은 순수한 재미를 위한 가상 게임입니다. 실제 돈과는 전혀 관련이 없습니다. ⚠️
+            </p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
